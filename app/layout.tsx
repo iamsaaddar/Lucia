@@ -26,18 +26,18 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Lucia Studio',
   description:
-    'Interactive 2.5D character model showcase styled in GTA key-art fashion with four synchronized turnaround angles, zoom inspection, and reference comparison.',
+    'Interactive GTA key-art wardrobe simulator featuring your locked Lucia character across six pixel-aligned outfits, four base turnaround angles, split compare slider, studio moods, and an AI Stylist.',
   openGraph: {
     title: 'Lucia Studio',
     description:
-      'Interactive 2.5D character model showcase styled in GTA key-art fashion with four synchronized turnaround angles, zoom inspection, and reference comparison.',
+      'Interactive GTA key-art wardrobe simulator featuring your locked Lucia character across six pixel-aligned outfits, four base turnaround angles, split compare slider, studio moods, and an AI Stylist.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Lucia Studio',
     description:
-      'Interactive 2.5D character model showcase styled in GTA key-art fashion with four synchronized turnaround angles, zoom inspection, and reference comparison.',
+      'Interactive GTA key-art wardrobe simulator featuring your locked Lucia character across six pixel-aligned outfits, four base turnaround angles, split compare slider, studio moods, and an AI Stylist.',
   },
 };
 
