@@ -1,5 +1,5 @@
-import LuciaStudio from '@/components/LuciaStudio';
+import CharacterStudio from '@/components/CharacterStudio';
 
 export default function HomePage() {
-  return <LuciaStudio />;
+  return <CharacterStudio />;
 }

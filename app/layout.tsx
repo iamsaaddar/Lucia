@@ -26,18 +26,18 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Lucia Studio',
   description:
-    'Interactive 3D character wardrobe simulator inspired by Vice City golden-hour style, featuring a sculpted rotatable model, swappable outfits, fabric customization, and AI-generated looks.',
+    'Interactive 2.5D character model showcase styled in GTA key-art fashion with four synchronized turnaround angles, zoom inspection, and reference comparison.',
   openGraph: {
     title: 'Lucia Studio',
     description:
-      'Interactive 3D character wardrobe simulator inspired by Vice City golden-hour style, featuring a sculpted rotatable model, swappable outfits, fabric customization, and AI-generated looks.',
+      'Interactive 2.5D character model showcase styled in GTA key-art fashion with four synchronized turnaround angles, zoom inspection, and reference comparison.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Lucia Studio',
     description:
-      'Interactive 3D character wardrobe simulator inspired by Vice City golden-hour style, featuring a sculpted rotatable model, swappable outfits, fabric customization, and AI-generated looks.',
+      'Interactive 2.5D character model showcase styled in GTA key-art fashion with four synchronized turnaround angles, zoom inspection, and reference comparison.',
   },
 };
 
@@ -53,7 +53,7 @@ export default function RootLayout({
     >
       <body
         suppressHydrationWarning
-        className="bg-[#181215] text-[#FAF4F0] font-sans antialiased overflow-hidden selection:bg-[#E8785A]/30 selection:text-[#FAF4F0]"
+        className="bg-[#F3ECE4] text-[#1C1618] font-sans antialiased overflow-hidden selection:bg-[#D96B4B]/25 selection:text-[#1C1618]"
       >
         {children}
       </body>

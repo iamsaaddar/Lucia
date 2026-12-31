@@ -14,8 +14,8 @@
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background-color: #181215;
-    color: #faf4f0;
+    background-color: #f3ece4;
+    color: #1c1618;
   }
 
   * {
@@ -23,41 +23,36 @@
   }
 }
 
-/* Subtle horizontal scrollbar for wardrobe strips */
-.wardrobe-scroll::-webkit-scrollbar {
-  height: 4px;
-  width: 4px;
+@keyframes studio-breathe {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -3px, 0) scale(1.006);
+  }
 }
 
-.wardrobe-scroll::-webkit-scrollbar-track {
-  background: transparent;
+.character-breathe {
+  animation: studio-breathe 5.2s ease-in-out infinite;
+  transform-origin: 50% 82%;
 }
 
-.wardrobe-scroll::-webkit-scrollbar-thumb {
-  background: rgba(255, 224, 198, 0.18);
-  border-radius: 9999px;
+@media (prefers-reduced-motion: reduce) {
+  .character-breathe {
+    animation: none;
+  }
 }
 
-.wardrobe-scroll::-webkit-scrollbar-thumb:hover {
-  background: rgba(232, 120, 90, 0.55);
-}
-
-/* Custom hairline color swatch input */
-input[type='color'].swatch-input {
-  -webkit-appearance: none;
-  appearance: none;
-  padding: 0;
-  border: 1px solid rgba(255, 224, 198, 0.25);
-  border-radius: 6px;
-  background: transparent;
-  cursor: pointer;
-}
-
-input[type='color'].swatch-input::-webkit-color-swatch-wrapper {
-  padding: 2px;
-}
-
-input[type='color'].swatch-input::-webkit-color-swatch {
-  border: none;
-  border-radius: 4px;
+.plate-edge-fade {
+  -webkit-mask-image: radial-gradient(
+    ellipse 86% 94% at 50% 50%,
+    #000 74%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 86% 94% at 50% 50%,
+    #000 74%,
+    rgba(0, 0, 0, 0) 100%
+  );
 }
