@@ -26,18 +26,18 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Lucia Studio',
   description:
-    'High-clarity character fitting studio featuring Lucia in her default black bra and underwear base layer with selectable tops, side menu controls, zoom inspection, and base comparison.',
+    'True 1024×1024 transparent-layer HTML5 Canvas wardrobe compositor for Lucia with aligned slot stacking, tuck and hair conflict rules, custom PNG uploads, Save/Load JSON presets, Randomize, and offscreen transparent PNG export.',
   openGraph: {
     title: 'Lucia Studio',
     description:
-      'High-clarity character fitting studio featuring Lucia in her default black bra and underwear base layer with selectable tops, side menu controls, zoom inspection, and base comparison.',
+      'True 1024×1024 transparent-layer HTML5 Canvas wardrobe compositor for Lucia with aligned slot stacking, tuck and hair conflict rules, custom PNG uploads, Save/Load JSON presets, Randomize, and offscreen transparent PNG export.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Lucia Studio',
     description:
-      'High-clarity character fitting studio featuring Lucia in her default black bra and underwear base layer with selectable tops, side menu controls, zoom inspection, and base comparison.',
+      'True 1024×1024 transparent-layer HTML5 Canvas wardrobe compositor for Lucia with aligned slot stacking, tuck and hair conflict rules, custom PNG uploads, Save/Load JSON presets, Randomize, and offscreen transparent PNG export.',
   },
 };
 
@@ -53,7 +53,7 @@ export default function RootLayout({
     >
       <body
         suppressHydrationWarning
-        className="bg-[#F0EBE1] text-[#141416] font-sans antialiased overflow-hidden selection:bg-[#141416]/15 selection:text-[#141416]"
+        className="bg-[#E8E6E1] text-[#141416] font-sans antialiased overflow-hidden selection:bg-[#141416]/15 selection:text-[#141416]"
       >
         {children}
       </body>

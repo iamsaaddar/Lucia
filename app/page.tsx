@@ -1,5 +1,5 @@
-import LuciaFittingStudio from '@/components/LuciaFittingStudio';
+import LayeredStudio from '@/components/LayeredStudio';
 
 export default function HomePage() {
-  return <LuciaFittingStudio />;
+  return <LayeredStudio />;
 }
