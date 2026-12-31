@@ -26,18 +26,18 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Lucia Studio',
   description:
-    'Interactive GTA key-art wardrobe simulator featuring your locked Lucia character across six pixel-aligned outfits, four base turnaround angles, split compare slider, studio moods, and an AI Stylist.',
+    'High-clarity character fitting studio featuring Lucia in her default black bra and underwear base layer with selectable tops, side menu controls, zoom inspection, and base comparison.',
   openGraph: {
     title: 'Lucia Studio',
     description:
-      'Interactive GTA key-art wardrobe simulator featuring your locked Lucia character across six pixel-aligned outfits, four base turnaround angles, split compare slider, studio moods, and an AI Stylist.',
+      'High-clarity character fitting studio featuring Lucia in her default black bra and underwear base layer with selectable tops, side menu controls, zoom inspection, and base comparison.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Lucia Studio',
     description:
-      'Interactive GTA key-art wardrobe simulator featuring your locked Lucia character across six pixel-aligned outfits, four base turnaround angles, split compare slider, studio moods, and an AI Stylist.',
+      'High-clarity character fitting studio featuring Lucia in her default black bra and underwear base layer with selectable tops, side menu controls, zoom inspection, and base comparison.',
   },
 };
 
@@ -53,7 +53,7 @@ export default function RootLayout({
     >
       <body
         suppressHydrationWarning
-        className="bg-[#F3ECE4] text-[#1C1618] font-sans antialiased overflow-hidden selection:bg-[#D96B4B]/25 selection:text-[#1C1618]"
+        className="bg-[#F0EBE1] text-[#141416] font-sans antialiased overflow-hidden selection:bg-[#141416]/15 selection:text-[#141416]"
       >
         {children}
       </body>
