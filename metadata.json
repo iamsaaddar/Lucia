@@ -1,0 +1,6 @@
+{
+  "name": "Lucia Studio",
+  "description": "Interactive 3D character wardrobe simulator inspired by Vice City golden-hour style, featuring a sculpted rotatable model, swappable outfits, fabric customization, and AI-generated looks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
